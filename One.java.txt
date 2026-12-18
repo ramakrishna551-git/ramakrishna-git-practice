@@ -1,0 +1,13 @@
+
+public class HelloWorld {
+
+    public static void main(String[] args) {
+
+        String name = "Ramakrishna";
+        String course = "Git and DevOps";
+
+        System.out.println("Hello, " + name);
+        System.out.println("Welcome to " + course);
+        System.out.println("My first Java program using Git!");
+    }
+}
